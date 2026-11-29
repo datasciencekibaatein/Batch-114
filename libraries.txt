@@ -1,0 +1,4 @@
+numpy: Numerical Calculation, 
+pandas: File handling 
+matplotlib: Creating visuals , basic charst and layout of the visuals
+seaborn: on top of matplotlib, which provides better visuals , which i compatible with pandas dataframe
